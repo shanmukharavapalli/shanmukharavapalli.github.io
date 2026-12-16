@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected work by Shanmukh Aravapalli, a Drexel AI and machine learning student building applied ML tools and mobile products in Philadelphia.">
+  <meta name="theme-color" content="#101419">
+  <title>Shanmukh Aravapalli | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="masthead">
+    <header class="frame">
+      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SA</span> <span>Shanmukh Aravapalli</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#junto">JUNTO</a>
+        <a href="#experience">Experience</a>
+        <a href="#resume">Résumé</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <fieldset class="appearance" hidden aria-label="Color theme">
+        <label><input name="theme" type="radio" value="light"><span>Light</span></label>
+        <label><input name="theme" type="radio" value="system"><span>System</span></label>
+        <label><input name="theme" type="radio" value="dark"><span>Dark</span></label>
+      </fieldset>
+    </header>
+  </div>
+  <main id="main">
+    <div class="masthead">
+      <section id="top" class="hero frame" aria-labelledby="name">
+        <div>
+          <p class="label">Drexel University · AI &amp; Machine Learning</p>
+          <h1 id="name"><span>Shanmukh</span><em>Aravapalli</em></h1>
+          <p class="intro">I build mobile products and test machine learning in the real world.</p>
+          <p class="hero-detail">I study AI &amp; Machine Learning at Drexel. Right now I’m building JUNTO for student teams and using SEPTA data to see where delay forecasts hold up.</p>
+          <div class="actions">
+            <a class="button light" href="#work">Explore my work</a>
+            <a class="button ghost" href="assets/Shanmukh_Aravapalli_Resume.pdf">View résumé</a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <img src="assets/shanmukh.jpg" width="544" height="680" alt="Portrait of Shanmukh Aravapalli" fetchpriority="high">
+          <figcaption><span>Philadelphia, PA</span><span>Drexel ’31</span></figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <div class="frame">
+    <section class="showcase" aria-labelledby="showcase-title">
+      <div class="showcase-heading">
+        <h2 id="showcase-title">A look at what I build</h2>
+        <div class="showcase-controls" hidden aria-label="Project preview controls">
+          <button type="button" data-direction="-1" aria-label="Previous project preview">‹</button>
+          <button type="button" data-direction="1" aria-label="Next project preview">›</button>
+        </div>
+      </div>
+      <div class="showcase-track" tabindex="0" aria-label="Project previews">
+        <a class="showcase-card showcase-transit" href="#transit">
+          <div class="showcase-media"><img src="assets/transit-comparison.png" width="2141" height="1157" alt=""></div>
+          <div><strong>Transit Reliability Lab</strong><span>SEPTA forecasting benchmark</span></div>
+        </a>
+        <a class="showcase-card showcase-junto" href="#junto">
+          <div class="showcase-media" aria-hidden="true"><img src="assets/junto-discover.jpg" width="228" height="450" alt=""><img src="assets/junto-roles.jpg" width="228" height="450" alt=""></div>
+          <div><strong>JUNTO</strong><span>Campus collaboration prototype</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">Selected work</h2></div>
+      <article class="story" id="transit">
+        <div class="story-copy">
+          <p class="label">Applied machine learning · Python, DuckDB, Streamlit</p>
+          <h3>Transit Reliability Lab</h3>
+          <p>I built a pipeline for SEPTA’s TrainView feed to see whether the next reported delay could be forecast from past train reports. DuckDB pairs observations by train number and service date, using the first eligible update 8–12 minutes later as the outcome.</p>
+          <dl class="metrics">
+            <div><dt>Historical examples</dt><dd>92,474</dd></div>
+            <div><dt>Walk-forward folds</dt><dd>12</dd></div>
+            <div><dt>Lower development MAE</dt><dd>10.4%</dd></div>
+          </dl>
+          <details>
+            <summary>What changed in live evaluation?</summary>
+            <p>The median-change regressor beat persistence in development (2.695 vs. 3.008 minutes MAE). On 58 eligible examples from 62 live-feed snapshots, persistence performed better, so I kept automatic live forecasts disabled.</p>
+          </details>
+          <div class="actions">
+            <a class="button primary" href="https://transit-reliability-lab-ahxkd8ck4c3wrux6owgwrd.streamlit.app/">Open dashboard</a>
+            <a class="button border" href="https://github.com/shanmukharavapalli/transit-reliability-lab">Source and methods</a>
+          </div>
+        </div>
+        <figure class="chart">
+          <div class="chart-heading"><strong>SEPTA delay benchmark</strong><span>12 validation folds</span></div>
+          <a href="assets/transit-comparison.png">
+            <img src="assets/transit-comparison.png" alt="Daily reported-delay forecasting errors across twelve development days for persistence, recent trend, median change, and decision tree" width="2141" height="1157">
+          </a>
+          <figcaption>Reported-delay forecast error across 12 chronological development folds. Select the chart to see it at full size.</figcaption>
+        </figure>
+      </article>
+
+      <div class="more-work">
+        <article>
+          <p class="label">Consumer product</p>
+          <h3>OdorKick</h3>
+          <p>I developed and tested an odor-control product with high school sports teams, then sold 300+ units online and at trade shows at $15 each. I raised $7,500 in funding through angel investment and the venture’s first trade show.</p>
+        </article>
+        <article>
+          <p class="label">Unity · C#</p>
+          <h3>SpeakUp</h3>
+          <p>I helped build a VR public-speaking simulator with speech transcription, delivery feedback, and an audience that reacts as you speak. We demonstrated it to 100+ participants.</p>
+          <a class="text-link" href="https://github.com/shanmukharavapalli/SpeakUp">View source code</a>
+        </article>
+        <article>
+          <p class="label">Hardware prototype · 2023</p>
+          <h3>Legal voice assistant</h3>
+          <p>I built a voice-assistant device for legal professionals. The project placed second overall at the CBSE National Science Fair.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="junto" class="section" aria-labelledby="junto-section-title">
+      <div class="section-heading"><h2 id="junto-section-title">Building JUNTO</h2></div>
+      <article class="story junto">
+        <div class="story-copy">
+          <p class="label">Mobile product · In development</p>
+          <h3>JUNTO</h3>
+          <p>JUNTO helps Drexel students find projects that need their skills and helps project leads recruit for specific open roles. I interviewed 60+ students and built the React Native and TypeScript prototype around both sides of that process.</p>
+          <p>Students can apply to roles through the swipe-based discovery flow. Project leads can invite teammates from a skills-based directory. I’m designing the PostgreSQL schema that connects accepted applications and invitations to roles and team workspace access.</p>
+        </div>
+        <div class="junto-preview">
+          <figure>
+            <a href="assets/junto-discover.jpg"><img src="assets/junto-discover.jpg" loading="lazy" width="228" height="450" alt="The JUNTO project discovery screen showing a project card and available roles"></a>
+            <figcaption>Project discovery</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/junto-roles.jpg"><img src="assets/junto-roles.jpg" loading="lazy" width="228" height="450" alt="The JUNTO role selection sheet with Frontend, UX Research, and Data options"></a>
+            <figcaption>Role selection</figcaption>
+          </figure>
+        </div>
+        <details class="flow">
+          <summary>How students form a team</summary>
+          <ol>
+            <li><strong>Discover a project</strong><span>Browse student ideas and the roles each project needs.</span></li>
+            <li><strong>Apply or send an invitation</strong><span>Students select an open role. Project leads can use the skills directory to reach out.</span></li>
+            <li><strong>Join the team</strong><span>Team membership and workspace access are part of the backend design.</span></li>
+          </ol>
+        </details>
+      </article>
+
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+      <div class="timeline">
+        <article>
+          <div><p class="label">Sep 2026–Present</p><h3>Drexel University VIP</h3><p class="role">Undergraduate Researcher</p></div>
+          <p>In Dr. Matthew McDonald’s group, I curated pharmaceutical patent data, verified SMILES structures and crystal-form assignments against source documents, and trained a four-class Chemprop baseline using 163 labeled hygroscopicity observations.</p>
+        </article>
+        <article>
+          <div><p class="label">Oct 2025–Jan 2026</p><h3>Genzeon</h3><p class="role">Machine Learning Intern</p></div>
+          <p>I personally created 2,000+ bounding-box annotations for HIP One across healthcare reports and insurance forms. I evaluated layout detection and OCR separately to distinguish region detection errors from transcription errors.</p>
+        </article>
+        <article>
+          <div><p class="label">2024–2025</p><h3>Prana Office Spaces</h3><p class="role">Marketing Outreach Lead Intern</p></div>
+          <p>I revamped the company website, led logistics and marketing for three events, and contributed to 25 rental leads, 10 of which converted to tenants.</p>
+        </article>
+      </div>
+      <h3 class="leadership-title">Leadership &amp; volunteering</h3>
+      <div class="more-work community">
+        <article>
+          <h4>Drexel USGA</h4>
+          <p>I represent the Class of 2031 as a Freshman Senator and serve on the Student Life, Marketing, and Academic Transformation committees.</p>
+        </article>
+        <article>
+          <h4>Asha Jyothi</h4>
+          <p>I lead outreach and sponsorships as a core volunteer, with 300+ volunteer hours since 2023. Our team raised $14,000+ to help cover cataract surgeries for patients who couldn’t afford them.</p>
+        </article>
+        <article>
+          <h4>CureOn · CureHacks</h4>
+          <p>I handle sponsor outreach for a 24-hour Philadelphia healthcare hackathon designed for 150–200 participants.</p>
+          <a class="text-link" href="https://cureonhealth.org/">CureOn</a>
+        </article>
+        <article>
+          <h4>The Desmond Project</h4>
+          <p>As Assistant Director of Sales and Marketing, I managed 15 teammates and secured 20+ sponsors. Our 68-student program raised $40,000+ in one year.</p>
+        </article>
+        <article>
+          <h4>VenturED</h4>
+          <p>As Director of Fellowship, I led a team of 6+ and helped coordinate startup partnerships, placements, and selection for about 300 fellows per cohort.</p>
+        </article>
+      </div>
+      <div class="background-grid">
+        <article>
+          <h3>Education</h3>
+          <p>Drexel University · B.S. in Artificial Intelligence &amp; Machine Learning</p>
+          <p>Expected June 2031 · 3.85 GPA</p>
+        </article>
+        <article>
+          <h3>Tools I use</h3>
+          <p>Python, TypeScript, C#, React Native, Expo, DuckDB, scikit-learn, Streamlit, Chemprop, Unity, and Git.</p>
+        </article>
+        <article>
+          <h3>Outside school</h3>
+          <p>I’m into visual effects, art, cooking, and entrepreneurship. I first worked at a VFX studio when I was 14.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section" aria-labelledby="resume-title">
+      <div class="resume-copy">
+        <h2 id="resume-title">Résumé</h2>
+        <p>My technical experience, projects, and leadership on one page.</p>
+        <div class="actions">
+          <a class="button primary" href="assets/Shanmukh_Aravapalli_Resume.pdf" download>Download PDF</a>
+          <button class="button border" type="button" id="open-resume" hidden>View full screen</button>
+        </div>
+      </div>
+      <a class="resume-paper" href="assets/Shanmukh_Aravapalli_Resume.pdf" aria-label="Open résumé PDF">
+        <img src="assets/resume-preview.jpg" alt="Preview of Shanmukh Aravapalli’s one-page résumé" width="804" height="1040" loading="lazy">
+      </a>
+    </section>
+    <dialog id="resume-dialog" aria-labelledby="resume-dialog-title">
+      <div class="dialog-head">
+        <h3 id="resume-dialog-title">Shanmukh Aravapalli · Résumé</h3>
+        <form method="dialog"><button class="button border" type="submit">Close</button></form>
+      </div>
+      <div class="dialog-body"><img src="assets/resume-preview.jpg" width="804" height="1040" loading="lazy" alt="One-page résumé preview"></div>
+    </dialog>
+
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Reach me by email or LinkedIn for co-op, research, and student project opportunities.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="mailto:shanmukharavapalli@gmail.com">Email me</a>
+        <a class="button border" href="https://www.linkedin.com/in/shanmukharavapalli/">LinkedIn</a>
+        <a class="button border" href="https://github.com/shanmukharavapalli">GitHub</a>
+      </div>
+    </section>
+
+    </div>
+  </main>
+  <footer class="frame"><span>Shanmukh Aravapalli</span><a class="text-link" href="#top">Back to top</a></footer>
+</body>
+</html>
